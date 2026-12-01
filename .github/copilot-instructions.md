@@ -10,7 +10,7 @@ to help students understand each part of the generated code.
 
 ## About this project
 
-Students build a product-aware routine builder. Users:
+Students build a prduct-aware routine builder. Users:
 
 1. Browse L'Oréal products from `products.json` (filtered by category)
 2. Select products they want in their routine
